@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:15:59+05:30",
+  "generated_at": "2026-12-20T12:37:52+05:30",
   "track": "Data Science",
   "items": {
     "db-sql-select-all": {
@@ -12,15 +12,25 @@
       "first_solved_at": "2026-10-28T12:01:56+05:30",
       "last_pushed_at": "2026-10-28T12:01:58+05:30"
     },
+    "math-correlation-matrix": {
+      "title": "Math Correlation Matrix",
+      "difficulty": "",
+      "category": "Other",
+      "path": "math-correlation-matrix",
+      "url": "https://github.com/om-kale-26/trentorch-solutions/tree/main/math-correlation-matrix",
+      "language": "python",
+      "first_solved_at": "2026-12-20T12:37:52+05:30",
+      "last_pushed_at": "2026-12-20T12:37:52+05:30"
+    },
     "math-summarizing-distribution": {
-      "title": "Math Summarizing Distribution",
+      "title": "Summarizing Distributions",
       "difficulty": "",
       "category": "Other",
       "path": "math-summarizing-distribution",
       "url": "https://github.com/om-kale-26/trentorch-solutions/tree/main/math-summarizing-distribution",
       "language": "python",
       "first_solved_at": "2026-12-20T12:15:59+05:30",
-      "last_pushed_at": "2026-12-20T12:15:59+05:30"
+      "last_pushed_at": "2026-12-20T12:16:01+05:30"
     },
     "math-vectors-matrices-tensors": {
       "title": "Vectors, Matrices & Tensors",
