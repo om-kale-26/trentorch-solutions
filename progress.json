@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-20T12:37:52+05:30",
+  "generated_at": "2026-12-21T14:46:11+05:30",
   "track": "Data Science",
   "items": {
+    "data-science-categorical-association": {
+      "title": "Data Science Categorical Association",
+      "difficulty": "",
+      "category": "Other",
+      "path": "data-science-categorical-association",
+      "url": "https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-categorical-association",
+      "language": "python",
+      "first_solved_at": "2026-12-21T14:46:11+05:30",
+      "last_pushed_at": "2026-12-21T14:46:11+05:30"
+    },
     "db-sql-select-all": {
       "title": "SELECT All Rows",
       "difficulty": "",
@@ -13,14 +23,14 @@
       "last_pushed_at": "2026-10-28T12:01:58+05:30"
     },
     "math-correlation-matrix": {
-      "title": "Math Correlation Matrix",
+      "title": "Correlation Matrix",
       "difficulty": "",
       "category": "Other",
       "path": "math-correlation-matrix",
       "url": "https://github.com/om-kale-26/trentorch-solutions/tree/main/math-correlation-matrix",
       "language": "python",
       "first_solved_at": "2026-12-20T12:37:52+05:30",
-      "last_pushed_at": "2026-12-20T12:37:52+05:30"
+      "last_pushed_at": "2026-12-20T12:37:53+05:30"
     },
     "math-summarizing-distribution": {
       "title": "Summarizing Distributions",

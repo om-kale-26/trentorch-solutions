@@ -2,7 +2,7 @@
 
 My data science practice from [TrenTorch](https://trentorch.com/questions/part-data-science). Every solution here was written by hand.
 
-**4** solved of 135 · 2 of 6 topics started
+**5** solved of 135 · 2 of 6 topics started
 
 [![Coverage](coverage.svg)](coverage.svg)
 
@@ -20,7 +20,8 @@ My data science practice from [TrenTorch](https://trentorch.com/questions/part-d
 |---|---|---|---|
 | Vectors, Matrices & Tensors | - | 2026-10-28 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/math-vectors-matrices-tensors) |
 | Summarizing Distributions | - | 2026-12-20 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/math-summarizing-distribution) |
-| Math Correlation Matrix | - | 2026-12-20 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/math-correlation-matrix) |
+| Correlation Matrix | - | 2026-12-20 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/math-correlation-matrix) |
+| Data Science Categorical Association | - | 2026-12-21 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-categorical-association) |
 
 ---
 
