@@ -2,7 +2,7 @@
 
 My data science practice from [TrenTorch](https://trentorch.com/questions/part-data-science). Every solution here was written by hand.
 
-**7** solved of 135 · 2 of 6 topics started
+**8** solved of 135 · 2 of 6 topics started
 
 [![Coverage](coverage.svg)](coverage.svg)
 
@@ -23,7 +23,8 @@ My data science practice from [TrenTorch](https://trentorch.com/questions/part-d
 | Correlation Matrix | - | 2026-12-20 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/math-correlation-matrix) |
 | Categorical Association | - | 2026-12-21 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-categorical-association) |
 | Series, Index Alignment & Arithmetic | - | 2026-12-21 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-series-alignment) |
-| Data Science Pandas Label Vs Position | - | 2026-12-22 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-label-vs-position) |
+| Label vs Position Selection | - | 2026-12-22 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-label-vs-position) |
+| Data Science Pandas Boolean Filtering | - | 2026-12-22 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-boolean-filtering) |
 
 ---
 
