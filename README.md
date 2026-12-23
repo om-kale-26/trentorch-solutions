@@ -2,7 +2,7 @@
 
 My data science practice from [TrenTorch](https://trentorch.com/questions/part-data-science). Every solution here was written by hand.
 
-**11** solved of 135 · 2 of 6 topics started
+**12** solved of 135 · 2 of 6 topics started
 
 [![Coverage](coverage.svg)](coverage.svg)
 
@@ -28,6 +28,7 @@ My data science practice from [TrenTorch](https://trentorch.com/questions/part-d
 | Sorting, Ranking & Top-N | - | 2026-12-23 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-sorting-ranking) |
 | Assemble: A First Look at a Dataset | - | 2026-12-23 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-assemble-first-look) |
 | GroupBy & Aggregation | - | 2026-12-23 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-groupby-aggregate) |
+| Data Science Pandas Merge Join | - | 2026-12-23 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-merge-join) |
 
 ---
 
