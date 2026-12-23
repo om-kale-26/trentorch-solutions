@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:56:25+05:30",
+  "generated_at": "2026-12-23T13:48:24+05:30",
   "track": "Data Science",
   "items": {
     "data-science-categorical-association": {
@@ -11,6 +11,16 @@
       "language": "python",
       "first_solved_at": "2026-12-21T14:46:11+05:30",
       "last_pushed_at": "2026-12-21T14:46:12+05:30"
+    },
+    "data-science-pandas-assemble-first-look": {
+      "title": "Data Science Pandas Assemble First Look",
+      "difficulty": "",
+      "category": "Other",
+      "path": "data-science-pandas-assemble-first-look",
+      "url": "https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-assemble-first-look",
+      "language": "python",
+      "first_solved_at": "2026-12-23T13:48:24+05:30",
+      "last_pushed_at": "2026-12-23T13:48:24+05:30"
     },
     "data-science-pandas-boolean-filtering": {
       "title": "Boolean Masks & Filtering",
@@ -43,14 +53,14 @@
       "last_pushed_at": "2026-12-21T21:46:17+05:30"
     },
     "data-science-pandas-sorting-ranking": {
-      "title": "Data Science Pandas Sorting Ranking",
+      "title": "Sorting, Ranking & Top-N",
       "difficulty": "",
       "category": "Other",
       "path": "data-science-pandas-sorting-ranking",
       "url": "https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-sorting-ranking",
       "language": "python",
       "first_solved_at": "2026-12-23T12:56:25+05:30",
-      "last_pushed_at": "2026-12-23T12:56:25+05:30"
+      "last_pushed_at": "2026-12-23T12:56:27+05:30"
     },
     "db-sql-select-all": {
       "title": "SELECT All Rows",
