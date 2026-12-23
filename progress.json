@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:48:24+05:30",
+  "generated_at": "2026-12-23T14:11:27+05:30",
   "track": "Data Science",
   "items": {
     "data-science-categorical-association": {
@@ -13,14 +13,14 @@
       "last_pushed_at": "2026-12-21T14:46:12+05:30"
     },
     "data-science-pandas-assemble-first-look": {
-      "title": "Data Science Pandas Assemble First Look",
+      "title": "Assemble: A First Look at a Dataset",
       "difficulty": "",
       "category": "Other",
       "path": "data-science-pandas-assemble-first-look",
       "url": "https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-assemble-first-look",
       "language": "python",
       "first_solved_at": "2026-12-23T13:48:24+05:30",
-      "last_pushed_at": "2026-12-23T13:48:24+05:30"
+      "last_pushed_at": "2026-12-23T13:48:25+05:30"
     },
     "data-science-pandas-boolean-filtering": {
       "title": "Boolean Masks & Filtering",
@@ -31,6 +31,16 @@
       "language": "python",
       "first_solved_at": "2026-12-22T11:32:35+05:30",
       "last_pushed_at": "2026-12-22T11:32:36+05:30"
+    },
+    "data-science-pandas-groupby-aggregate": {
+      "title": "GroupBy & Aggregation",
+      "difficulty": "",
+      "category": "Other",
+      "path": "data-science-pandas-groupby-aggregate",
+      "url": "https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-groupby-aggregate",
+      "language": "python",
+      "first_solved_at": "2026-12-23T14:11:25+05:30",
+      "last_pushed_at": "2026-12-23T14:11:27+05:30"
     },
     "data-science-pandas-label-vs-position": {
       "title": "Label vs Position Selection",

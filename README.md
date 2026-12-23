@@ -2,7 +2,7 @@
 
 My data science practice from [TrenTorch](https://trentorch.com/questions/part-data-science). Every solution here was written by hand.
 
-**10** solved of 135 · 2 of 6 topics started
+**11** solved of 135 · 2 of 6 topics started
 
 [![Coverage](coverage.svg)](coverage.svg)
 
@@ -26,7 +26,8 @@ My data science practice from [TrenTorch](https://trentorch.com/questions/part-d
 | Label vs Position Selection | - | 2026-12-22 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-label-vs-position) |
 | Boolean Masks & Filtering | - | 2026-12-22 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-boolean-filtering) |
 | Sorting, Ranking & Top-N | - | 2026-12-23 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-sorting-ranking) |
-| Data Science Pandas Assemble First Look | - | 2026-12-23 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-assemble-first-look) |
+| Assemble: A First Look at a Dataset | - | 2026-12-23 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-assemble-first-look) |
+| GroupBy & Aggregation | - | 2026-12-23 | [solution](https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-groupby-aggregate) |
 
 ---
 
