@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:12:13+05:30",
+  "generated_at": "2026-12-24T15:07:10+05:30",
   "track": "Data Science",
   "items": {
     "data-science-categorical-association": {
@@ -62,15 +62,25 @@
       "first_solved_at": "2026-12-23T21:17:40+05:30",
       "last_pushed_at": "2026-12-23T21:17:42+05:30"
     },
+    "data-science-pandas-missing-values": {
+      "title": "Data Science Pandas Missing Values",
+      "difficulty": "",
+      "category": "Other",
+      "path": "data-science-pandas-missing-values",
+      "url": "https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-missing-values",
+      "language": "python",
+      "first_solved_at": "2026-12-24T15:07:10+05:30",
+      "last_pushed_at": "2026-12-24T15:07:10+05:30"
+    },
     "data-science-pandas-pivot-crosstab": {
-      "title": "Data Science Pandas Pivot Crosstab",
+      "title": "Pivot Tables, Crosstabs & Reshaping",
       "difficulty": "",
       "category": "Other",
       "path": "data-science-pandas-pivot-crosstab",
       "url": "https://github.com/om-kale-26/trentorch-solutions/tree/main/data-science-pandas-pivot-crosstab",
       "language": "python",
       "first_solved_at": "2026-12-24T14:12:13+05:30",
-      "last_pushed_at": "2026-12-24T14:12:13+05:30"
+      "last_pushed_at": "2026-12-24T14:12:14+05:30"
     },
     "data-science-pandas-series-alignment": {
       "title": "Series, Index Alignment & Arithmetic",
